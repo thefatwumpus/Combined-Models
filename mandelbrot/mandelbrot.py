@@ -41,7 +41,6 @@ def get_block_color(iter_count, max_iter):
 mc = MinecraftRCON()
 
 print(" MANDELBROT FRACTAL GENERATOR")
-print("======================================")
 print()
 
 center_x, center_y, center_z = 0, 70, 0
@@ -125,5 +124,3 @@ for pattern_idx, (width, height, max_iter, scale, center_re, center_im, block_ty
 
 print()
 print(" PROGRAM DONE ")
-print(f" Mandelbrot fractal remains at (0, {center_y}, 0)")
-print(f" The last pattern spans {patterns[-1][0]} x {patterns[-1][1]} blocks")

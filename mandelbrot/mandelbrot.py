@@ -52,10 +52,10 @@ patterns = [
     # (width, height, max_iter, scale, center_re, center_im, block_type, description)
     # center_re/center_im is the point of the complex plane drawn at the middle of the
     # picture. The set spans about -2 to 0.47 on the real axis, so -0.75 centers it.
-    (200, 200, 30, 0.015, -0.75, 0.0, "wool", "GIANT Mandelbrot - Full View"),
-    (300, 300, 40, 0.010, -0.75, 0.0, "wool", "MASSIVE View - Huge Area"),
-    (400, 400, 50, 0.007, -0.75, 0.0, "wool", "COLOSSAL - Epic Scale"),
-    (150, 150, 150, 0.001, -0.7436, 0.1318, "wool", "Detailed Zoom - Seahorse Valley"),
+    (200, 200, 30, 0.015, -0.75, 0.0, "wool", "Full View"),
+    (300, 300, 40, 0.010, -0.75, 0.0, "wool", "Huge Area"),
+    (400, 400, 50, 0.007, -0.75, 0.0, "wool", "Epic Scale"),
+    (150, 150, 150, 0.001, -0.7436, 0.1318, "wool", "Seahorse Valley"),
 ]
 
 for pattern_idx, (width, height, max_iter, scale, center_re, center_im, block_type, description) in enumerate(patterns):
